@@ -7,7 +7,7 @@ I study how vision-language models can help robotic arms plan their movements.
 **Currently**
 
 - 🌱 Erasmus Mundus scholar in the [Intelligent Field Robotic Systems (IFRoS)](https://ifrosmaster.org/) master’s programme at the University of Girona and Eötvös Loránd University.
-- 🔭 Incoming master’s thesis intern at the [Technical University of Denmark (DTU)](https://engtech.dtu.dk/english/) with [Dr. Tran Nguyen Le](https://orbit.dtu.dk/en/persons/tran-nguyen-le/) (Jan–Apr 2027).
+- 🔭 Incoming master’s thesis intern at the [Technical University of Denmark (DTU)](https://engtech.dtu.dk/english/) .
 - 🎥 Founder of [RoboStarterLab](https://www.youtube.com/@RoboStarterLab), where I share robotics tutorials and experiments.
 
 **Previously**
