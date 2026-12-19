@@ -1,4 +1,4 @@
-### Hi, I'm Huy! 👋
+### Hi, I'm Huy (Henry DoBa)! 👋
 
 I study how vision-language models can help robotic arms plan their movements.
 
