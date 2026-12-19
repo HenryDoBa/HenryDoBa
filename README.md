@@ -1,27 +1,20 @@
-# Do Ba Quang Huy
+### Hi, I'm Huy! 👋
 
-[Portfolio](https://quanghuydoba-portfolio.netlify.app/) · [Google Scholar](https://scholar.google.com/citations?user=xDBXPP8AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/quanghuydoba/) · [YouTube](https://www.youtube.com/@RoboStarterLab)
+I study how vision-language models can help robotic arms plan their movements.
 
-I’m Huy, an Erasmus Mundus master’s student in **Intelligent Field Robotic Systems (IFRoS)**. I work on robot navigation, 3D perception and motion planning.
+[Website](https://quanghuydoba-portfolio.netlify.app/) | [CV](https://quanghuydoba-portfolio.netlify.app/Do_Ba_Quang_Huy_CV.pdf) | [Google Scholar](https://scholar.google.com/citations?user=xDBXPP8AAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/quanghuydoba/)
 
-*How should a robot arm choose between two collision-free paths when one passes close to a fragile object?* For my master’s thesis, I’m investigating how a vision-language model can help rank the paths that MoveIt 2 generates for a UR5 arm.
+**Currently**
 
-## Pomona · Hospital medication delivery robot
+- 🌱 Erasmus Mundus scholar in the [Intelligent Field Robotic Systems (IFRoS)](https://ifrosmaster.org/) master’s programme at the University of Girona and Eötvös Loránd University.
+- 🔭 Incoming master’s thesis intern at the [Technical University of Denmark (DTU)](https://engtech.dtu.dk/english/) with [Dr. Tran Nguyen Le](https://orbit.dtu.dk/en/persons/tran-nguyen-le/) (Jan–Apr 2027).
+- 🎥 Founder of [RoboStarterLab](https://www.youtube.com/@RoboStarterLab), where I share robotics tutorials and experiments.
 
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <a href="https://youtu.be/EfUYS0Sq2IQ"><img src="https://github.com/HenryDoBa/hospital-medication-delivery-robot-ifros-2026/raw/main/docs/images/real_environment.png" width="100%" alt="Pomona in the test corridor. Watch the real robot navigate to a marker."></a>
-    </td>
-    <td width="65%" valign="middle">
-      <p>Our team built a navigation system that guides Pomona to an ArUco marker. When LiDAR detects an obstacle blocking the route, the robot stops, plans a new path with RRT and continues toward the same destination.</p>
-      <p><a href="https://youtu.be/EfUYS0Sq2IQ"><strong>Watch the real robot</strong></a> · <a href="https://youtu.be/AlVZ5d2dU_M">Simulation</a> · <a href="https://github.com/HenryDoBa/hospital-medication-delivery-robot-ifros-2026">Code and experiments</a></p>
-    </td>
-  </tr>
-</table>
+**Previously**
 
-## More projects
+- Research assistant at VinUni Biorobotics Lab with Dr. Mai Thanh Thai, studying [wearable sensors for rehabilitation](https://www.nature.com/articles/s41598-026-56364-1).
+- Embedded software engineer at [FPT Software](https://fptsoftware.com/en/industries/automotive), working on CAN communication and diagnostics for AUTOSAR systems.
+- Data science intern at Natech Vietnam, working on industrial computer vision with Dr. Van-Nam Pham.
+- Student research assistant at [COMI Lab](https://www.researchgate.net/lab/COMI-Lab-Manh-Hung-Ha), Vietnam National University, Hanoi, with Dr. Manh-Hung Ha.
 
-- **[Autonomous exploration](https://www.youtube.com/watch?v=x3BlxHQRF6Y)** — A simulated TurtleBot selects frontiers to explore, plans routes with RRT and avoids nearby obstacles with the Dynamic Window Approach.
-- **[3D mapping with nuScenes](https://github.com/HenryDoBa/nuScenes-Point-Cloud-Aggregation)** — I combined 40 LiDAR keyframes, filtered likely moving objects and used six cameras to [add color to the map](https://youtu.be/JqDx1d_2OWE).
-- **[Camera–LiDAR calibration](https://github.com/HenryDoBa/Camera-LiDAR-Calibration)** — I used a sphere visible to both sensors to estimate the rigid transformation between their coordinate frames.
+📫 Reach me at **[dohuy9379@gmail.com](mailto:dohuy9379@gmail.com)**
